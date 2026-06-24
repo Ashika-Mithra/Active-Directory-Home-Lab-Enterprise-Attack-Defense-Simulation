@@ -1,6 +1,6 @@
 # Active Directory Home Lab & Security Defense Lab
 
-## Overview
+## 📖 Overview
 
 This project demonstrates the deployment and security analysis of a Windows Active Directory environment in a virtualized lab. The objective is to gain hands-on experience with enterprise identity management, authentication mechanisms, user administration, attack simulation, and defensive monitoring.
 
@@ -8,7 +8,7 @@ The lab replicates a small corporate network consisting of a Domain Controller a
 
 ---
 
-## Objectives
+## 🎯 Objectives
 
 - Deploy and configure Active Directory Domain Services (AD DS)
 - Create and manage users, groups, and Organizational Units (OUs)
@@ -21,7 +21,7 @@ The lab replicates a small corporate network consisting of a Domain Controller a
 
 ---
 
-## Technologies Used
+## 🧰 Technologies Used
 
 | Category | Technology |
 |-----------|-----------|
@@ -37,7 +37,7 @@ The lab replicates a small corporate network consisting of a Domain Controller a
 
 ---
 
-## Implementation Steps
+## ⚙️ Implementation Steps
 
 ### Phase 1 – Environment Preparation
 
@@ -126,7 +126,7 @@ Using:
 
 ---
 
-## Active Directory Security Scenarios
+## ⚔️ Active Directory Security Scenarios
 
 The following scenarios were analyzed within the lab environment:
 
@@ -150,7 +150,7 @@ The following scenarios were analyzed within the lab environment:
 
 ---
 
-## Detection & Mitigation
+## 🛡️ Detection & Mitigation
 
 ### Detection Methods
 
@@ -171,7 +171,7 @@ The following scenarios were analyzed within the lab environment:
 
 ---
 
-## Security Concepts Demonstrated
+## 🧠 Security Concepts Demonstrated
 
 - Active Directory Administration
 - Domain Controller Management
@@ -186,7 +186,7 @@ The following scenarios were analyzed within the lab environment:
 
 ---
 
-## Learning Outcomes
+## 📚 Learning Outcomes
 
 Through this project, I developed practical experience in:
 
