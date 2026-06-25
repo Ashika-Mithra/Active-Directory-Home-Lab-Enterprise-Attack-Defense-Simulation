@@ -75,17 +75,6 @@ Create:
 - Security Groups
 - Domain Users
 
-Example Structure:
-
-```text
-CyberLab
-│
-├── IT
-├── HR
-├── Finance
-└── Domain Users
-```
-
 ---
 
 ### Phase 4 – Domain Join Workstations
